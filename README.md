@@ -1,6 +1,6 @@
 ### Hi, I'm Johnson Lu 👋
 
-Senior software engineer in applied AI, based in Taipei (UTC+8). I design and build LLM customer-service agents, plus the evaluation, monitoring, and release systems that keep them dependable in production. At Raccoon AI (conversational AI for 400+ businesses) since 2023, now leading its solution-delivery team. Most of my work lives in private company repositories; the contribution graph below includes them.
+Senior software engineer and team lead in applied AI, based in Taipei (UTC+8). I lead the solution-delivery team at Raccoon AI (conversational AI for 400+ businesses) and still design and build LLM customer-service agents, plus the evaluation, monitoring, and release systems that keep them dependable in production. At Raccoon AI since 2023. Most of my work lives in private company repositories; the contribution graph below includes them.
 
 **What I work on**
 - **AI agents**: primary developer of the first-generation AI customer-service agent for Zendesk; core architecture with pgvector retrieval, RAG, and a multi-agent design; 20+ brands integrated in 2024.
