@@ -4,7 +4,7 @@ Senior software engineer and team lead in applied AI, based in Taipei (UTC+8). I
 
 **What I work on**
 - **AI agents**: primary developer of the first-generation AI customer-service agent for Zendesk; core architecture with pgvector retrieval, RAG, and a multi-agent design; 20+ brands integrated in 2024.
-- **LLM evaluation**: an evaluation platform every customer bot must pass before release (LLM-as-judge, reproducible scores); cut the cost of a full run by 70% (US$600 to US$182).
+- **LLM evaluation**: the weekly release gate, which tests 140+ customer bots before every release (LLM-as-judge, reproducible scores); cut the cost of a full run by 70% (US$600 to US$182).
 - **Model decisions and reliability**: A/B tests on real questions before any model change, automatic OpenAI-to-Gemini failover, per-bot canary deploys, and bot-health alerts with an AI-generated first diagnosis.
 - **Release engineering**: a cross-repo release train, now the only release path for all of R&D, with one-click Slack deploys to Taipei and Tokyo; PR CI down from about 29 to under 10 minutes.
 - **Security**: led ISO/IEC 27001:2022 adoption through certification (2026-09).
