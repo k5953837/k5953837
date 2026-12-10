@@ -1,6 +1,6 @@
 ### Hi, I'm Johnson Lu 👋
 
-Senior software engineer in Taipei (UTC+8). I build the evaluation, monitoring, and release systems that keep LLM customer-service agents dependable in production. Most of my work lives in private company repositories; the contribution graph above includes them.
+Senior software engineer in Taipei (UTC+8). I build the evaluation, monitoring, and release systems that keep LLM customer-service agents dependable in production. Most of my work lives in private company repositories; the contribution graph below includes them.
 
 **What I work on**
 - **LLM evaluation**: an evaluation platform every customer bot must pass before release (LLM-as-judge, reproducible scores, bootstrap confidence intervals).
